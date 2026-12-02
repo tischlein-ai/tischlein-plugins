@@ -8,7 +8,7 @@ Dieses Repository ist der Plugin-Marketplace `tischlein`. Das Plugin `tischlein`
 
 > ⚠️ **Generiert.** Dieses Repository wird automatisch aus der tischlein-App erzeugt (veröffentlicht bei jedem Merge auf `main`). Manuelle Änderungen werden überschrieben.
 
-Version: **1.349.0**
+Version: **1.350.0**
 
 ## Skills
 
@@ -49,6 +49,7 @@ Version: **1.349.0**
 | `request-website` | `request-website` | verfügbar |
 | `sell-vouchers-and-tickets` | `sell-vouchers-and-tickets` | verfügbar |
 | `send-feedback` | `send-feedback` | verfügbar |
+| `seo-growth` | `seo-growth` | verfügbar |
 | `setup-event-location` | `setup-event-location` | verfügbar |
 | `setup-spa` | `setup-spa` | verfügbar |
 | `show-rooms` | `show-rooms` | verfügbar |

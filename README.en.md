@@ -8,7 +8,7 @@ This repository is the `tischlein` plugin marketplace. The `tischlein` plugin bu
 
 > ⚠️ **Generated.** This repository is generated from the tischlein app (published on every merge to `main`). Manual edits are overwritten.
 
-Version: **1.349.0**
+Version: **1.350.0**
 
 ## Skills
 
@@ -49,6 +49,7 @@ Version: **1.349.0**
 | `request-website` | `request-website` | available |
 | `sell-vouchers-and-tickets` | `sell-vouchers-and-tickets` | available |
 | `send-feedback` | `send-feedback` | available |
+| `seo-growth` | `seo-growth` | available |
 | `setup-event-location` | `setup-event-location` | available |
 | `setup-spa` | `setup-spa` | available |
 | `show-rooms` | `show-rooms` | available |
