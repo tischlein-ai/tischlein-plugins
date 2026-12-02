@@ -8,7 +8,7 @@ Dieses Repository ist der Plugin-Marketplace `tischlein`. Das Plugin `tischlein`
 
 > ⚠️ **Generiert.** Dieses Repository wird automatisch aus der tischlein-App erzeugt (veröffentlicht bei jedem Merge auf `main`). Manuelle Änderungen werden überschrieben.
 
-Version: **1.350.0**
+Version: **1.351.0**
 
 ## Skills
 
@@ -27,6 +27,7 @@ Version: **1.350.0**
 | `dish-costing` | `dish-costing` | verfügbar |
 | `fixed-costs` | `fixed-costs` | teilweise, Rest mit Meilenstein 10 |
 | `go-live` | `go-live` | verfügbar |
+| `google-business-profile` | `google-business-profile` | verfügbar |
 | `import-menu-from-pdf` | `import-menu-from-pdf` | verfügbar |
 | `insights` | `insights` | verfügbar |
 | `inventory` | `inventory` | verfügbar |

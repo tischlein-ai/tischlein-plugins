@@ -8,7 +8,7 @@ This repository is the `tischlein` plugin marketplace. The `tischlein` plugin bu
 
 > ⚠️ **Generated.** This repository is generated from the tischlein app (published on every merge to `main`). Manual edits are overwritten.
 
-Version: **1.350.0**
+Version: **1.351.0**
 
 ## Skills
 
@@ -27,6 +27,7 @@ Version: **1.350.0**
 | `dish-costing` | `dish-costing` | available |
 | `fixed-costs` | `fixed-costs` | partial, rest with milestone 10 |
 | `go-live` | `go-live` | available |
+| `google-business-profile` | `google-business-profile` | available |
 | `import-menu-from-pdf` | `import-menu-from-pdf` | available |
 | `insights` | `insights` | available |
 | `inventory` | `inventory` | available |
