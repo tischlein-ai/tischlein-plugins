@@ -1,6 +1,6 @@
 ---
 name: seo-growth
-description: 'Grow Google traffic of a venue website: check internal links, win keywords just behind page 1, find content gaps. Use for "SEO verbessern", "interne Verlinkung", "Keywords knapp vor Seite 1", "wofür ranke ich ohne Seite", "Content-Lücken", "warum ranke ich nicht für …", "internal linking", "striking distance" or "grow my Google traffic".'
+description: 'Grow Google traffic of a venue website and answer SEO strategy questions: check internal links, win keywords just behind page 1, find content gaps, and plan links from other local websites (backlinks) tailored to the venue. Use for "SEO-Strategie", "SEO verbessern", "Backlinks", "Links von anderen Seiten", "interne Verlinkung", "Keywords knapp vor Seite 1", "Content-Lücken", "warum ranke ich nicht für …", "internal linking", "striking distance" or "grow my Google traffic".'
 ---
 
 Call the tischlein MCP tool `get-guidance` with `topic: "seo-growth"` and follow exactly what it returns.
